@@ -1,19 +1,22 @@
 # Main Documentation
 
+This is a side-project.
+
+The idea of the project is to build a web application that help users to deploy/undeploy multiple Spring Boot applications and common Java .jar applications
+
+The challenge of this project is to avoid the use of Frameworks, to practice and learn fundamentals of Java, Architecture, etc...
+
 ## Project specifications
-- Name: imperator-server
-- Main Technology: Java
-- Description: The idea of "imperator-server" project is to create a web application that helps users to deploy/undeploy multiple Spring Boot applications in one server.
-The challenge of this project is to avoid the use of Frameworks.
+- Main Technologies: Java, Bash
 
 ## Architecture:
-The project actually consist on two different projects.
+Initially the project consist on two main projects.
 
-1. The first one is "imperator" that is the java application
-2. The second one is "imperator-server" that is the directories structure where the lib and the projects will be deployed
+1. **"imperator"**: Is the java application where runs the web server of the Admin Panel
+2. **"imperator-server"** Is the directories structure where the lib and the projects will be deployed
 
-Important directories in "imperator-server"
-- deployed (the user microservices .jars are placed when he deploy them)
-- lib (the .jar files are placed)
-- bin (script to run the server)
-- conf (any configuration file is placed)
+**"imperator-server"** directories structure:
+- **deployed** (the user microservices .jars are placed when he deploy them)
+- **lib** (the .jar files are placed)
+- **bin** (script to run the server)
+- **conf** (any configuration file is placed)
